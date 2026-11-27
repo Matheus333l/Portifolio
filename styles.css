@@ -1486,6 +1486,14 @@ main > section.is-rail-past {
     scroll-padding-top: 76px;
   }
 
+  .skills.is-rail-past {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    pointer-events: auto;
+    transition: none;
+  }
+
   .site-header {
     height: 68px;
     padding-inline: 20px;
